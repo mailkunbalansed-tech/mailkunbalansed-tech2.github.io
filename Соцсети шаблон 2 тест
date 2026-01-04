@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Мои соцсети</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #0f0c29, #302b63, #24243e);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #fff;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 30px;
+  border-radius: 25px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 60px rgba(0,0,0,0.6);
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  opacity: 0.7;
+  margin-bottom: 30px;
+}
+
+.link-btn {
+  display: block;
+  margin: 15px 0;
+  padding: 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 5px 20px rgba(255,255,255,0.1);
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.link-btn::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: rgba(255,255,255,0.05);
+  transform: rotate(45deg);
+  transition: 0.6s;
+}
+
+.link-btn:hover::before {
+  top: -70%;
+  left: -70%;
+}
+
+.link-btn:hover {
+  box-shadow: 0 8px 30px rgba(255,255,255,0.3);
+  transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Gordey Sokolov</h1>
+  <p>Мои соцсети</p>
+
+  <a href="https://t.me/Ohigxigxhd" class="link-btn">Telegram</a>
+  <a href="https://discord.com/users/mailk1" class="link-btn">Discord</a>
+  <a href="https://vk.com/id1049942874" class="link-btn">ВКонтакте</a>
+</div>
+</body>
+</html>
